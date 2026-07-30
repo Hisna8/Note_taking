@@ -1,0 +1,43 @@
+{
+  "info": {
+    "_postman_id": "a4a8cac8-85a7-4291-af29-4440bf6b0860",
+    "name": "Note_Taking",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "45884906",
+    "_collection_link": "https://go.postman.co/collection/45884906-a4a8cac8-85a7-4291-af29-4440bf6b0860?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "post",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "patch",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "delete",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
